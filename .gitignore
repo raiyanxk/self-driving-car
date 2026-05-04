@@ -1,0 +1,11 @@
+*.ppm
+*.jpg
+*.png
+
+.DS_Store
+__pycache__/
+.specstory/
+
+labels_copy/
+images_copy/
+images/

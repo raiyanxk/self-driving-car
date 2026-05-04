@@ -1,0 +1,29 @@
+{
+  "categories": [
+    {
+      "id": 0,
+      "name": "NO_ENTRY"
+    },
+    {
+      "id": 1,
+      "name": "SLOW"
+    },
+    {
+      "id": 2,
+      "name": "SPEED_LIMIT"
+    },
+    {
+      "id": 3,
+      "name": "STOP"
+    },
+    {
+      "id": 4,
+      "name": "YIELD"
+    }
+  ],
+  "info": {
+    "year": 2026,
+    "version": "1.0",
+    "contributor": "Label Studio"
+  }
+}

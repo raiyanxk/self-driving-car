@@ -1,0 +1,52 @@
+safety_node:
+  ros__parameters:
+    use: true
+    sim: true
+    ttc_threshold:
+      sim: 0.5
+      lab: 0.45
+    aeb_code: 0
+    peripheral: 
+      num_idx: 450
+      ratio: 2.2
+    dist_aeb: 
+      vis: 50
+      dist: 0.5
+
+
+gap_follow:
+  ros__parameters:
+    use: true
+    sim: false
+    max_range: 4.0
+    disparity_ratio: 1.5
+    speed_cmd: 
+      start: 0.8
+      max: 1.5
+      min: 0.7
+    speed_opt: 
+      interval: 1
+      up: 1.50
+      down: 0.60
+      faster: 1.30
+      slower: 0.90
+      tunnel_vision: 150
+    max_steer: 0.8
+    num_ignore: 200
+    rb: 
+      sim: 0.45
+      lab: 0.35
+    steer_ratio: 0.95
+
+    
+drive_control: 
+  ros__parameters:
+    driver: 'gap_follow'
+    config_lidar: 
+      safety: true
+      wall_follow: false
+      gap_follow: true 
+    aeb_rollback: 
+      use: false
+      back_v: 0.90
+      factor: 3

@@ -1,0 +1,11 @@
+path: .
+train: images/train
+val: images/val
+
+nc: 5
+names:
+  0: NO_ENTRY
+  1: SLOW
+  2: SPEED_LIMIT
+  3: STOP
+  4: YIELD

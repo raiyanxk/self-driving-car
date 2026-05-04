@@ -1,0 +1,23 @@
+<View>
+  <Image name="image" value="$image"/>
+  <RectangleLabels name="traffic_signs" toName="image">
+    <Label value="STOP" background="#e41a1c"/>
+    <Label value="SPEED_LIMIT" background="#377eb8"/>
+    <Label value="SLOW" background="#4daf4a"/>
+    <Label value="YIELD" background="#984ea3"/>
+    <Label value="NO_ENTRY" background="#ff7f00"/>
+  </RectangleLabels>
+  <View>
+    <Header value="Instructions" size="4"/>
+    <Markdown>
+Draw a **tight bounding box** around every visible traffic sign.
+
+- Label **only** these sign types: STOP, SPEED_LIMIT, SLOW, YIELD, and NO_ENTRY.
+- Do **not** label cars, roads, buildings, trees, people, or other non-sign objects.
+- Boxes must be as tight as possible around the sign itself, with minimal background.
+- If multiple target signs appear in the image, draw and label **each** one.
+- If a sign is partially visible but still recognizable, label it.
+- Ignore traffic signs that are not one of the five target classes.
+    </Markdown>
+  </View>
+</View>
