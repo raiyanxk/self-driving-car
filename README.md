@@ -1,4 +1,4 @@
-# Project A4: Traffic Sign Detection (YOLOv8)
+# Traffic Sign Detection (YOLOv8)
 
 This project focuses on traffic sign recognition for our F1TENTH autonomous car.
 
